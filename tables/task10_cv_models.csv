@@ -1,0 +1,4 @@
+Model,CV AUC,CV AUC ±,CV Accuracy
+Logistic Regression,0.715,0.009,0.711
+Linear SVM (calibrated),0.702,0.008,0.769
+Random Forest,0.708,0.008,0.769

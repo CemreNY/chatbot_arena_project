@@ -1,0 +1,35 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Data — re-creatable from HuggingFace
+rawdata/*
+!rawdata/.gitkeep
+workingdata/*
+!workingdata/.gitkeep
+tempdata/*
+!tempdata/.gitkeep
+
+# Large outputs
+*.parquet
+*.feather
+models/
+
+# Secrets
+.env
+.huggingface/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

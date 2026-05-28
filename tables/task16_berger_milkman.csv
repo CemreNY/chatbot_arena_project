@@ -1,0 +1,8 @@
+Emotion,Coef,OR,p-value,Pseudo R2,B&M prediction
+Anger,0.3962,1.4862,0.0002,0.0002,Positive (high arousal)
+Disgust,-0.1095,0.8963,0.1635,0.0,Unclear
+Fear,0.3131,1.3676,0.0,0.0004,Unclear
+Joy,0.3519,1.4217,0.0,0.0008,Unclear
+Neutral,-0.0527,0.9487,0.0888,0.0,Unclear
+Sadness,-0.649,0.5226,0.0,0.0017,Negative (low arousal)
+Surprise,-0.255,0.7749,0.0165,0.0001,Positive (high arousal)

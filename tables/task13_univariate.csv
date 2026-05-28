@@ -1,0 +1,14 @@
+Feature,OR,p-value,Pseudo R2
+Response length (words),1.003,0.0,0.0177
+Sentence count,1.0378,0.0,0.0142
+Prompt-response similarity,2.064,0.0,0.0035
+TTR,0.4778,0.0,0.003
+MTLD,1.004,0.0,0.0026
+Exclamations,1.1771,0.0,0.0025
+1st person rate,0.9778,0.0,0.0013
+2nd person rate,0.9857,0.0,0.0004
+FK Grade,0.9975,0.0379,0.0001
+Gunning Fog,0.9983,0.1395,0.0
+Question marks,1.0114,0.1912,0.0
+Avg sent length,0.9999,0.7487,0.0
+Flesch Ease,1.0,0.9547,0.0

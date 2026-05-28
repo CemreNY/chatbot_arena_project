@@ -1,0 +1,5 @@
+,coef,pvalue
+const,-1.0303,0.0
+prompt_len,0.0013,0.0
+n_words_resp,-0.0035,0.0
+vader_compound,-0.2695,0.0

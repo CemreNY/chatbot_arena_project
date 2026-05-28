@@ -1,0 +1,6 @@
+Model,Pseudo R2,N features
+M1: Length only,0.0173,1
+M2: + Dictionaries,0.0187,8
+M3: + Lexicons,0.019,10
+M4: + Transformers,0.0287,16
+M5: Full model,0.0442,20

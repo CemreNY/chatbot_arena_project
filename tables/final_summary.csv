@@ -1,0 +1,15 @@
+,0
+Total pairs analyzed,"29,166"
+Clear-winner share,71%
+Both-bad share,18%
+Unique models,20
+Biggest single predictor,Bullets (+17.8pp win rate)
+Winners vs losers length,131 vs 85 words (median)
+Berger & Milkman transfer,"Does NOT transfer (arousal flat, 1.4pp)"
+Model FE robustness,Formatting effects survive controlling for model identity
+Method count,"6 families (dict, lexicon, ML clf, transformers, extra, topic)"
+Best transformer (SiEBERT),Check task11_univariate_logit.csv
+GB AUC (all features),0.6463
+For LLM deployers,Enable markdown formatting in system prompt
+For RLHF designers,Control for formatting bias in reward model
+For content creators,Evaluate models on formatting-controlled benchmarks

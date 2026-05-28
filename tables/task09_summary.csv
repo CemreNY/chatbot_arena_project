@@ -1,0 +1,7 @@
+,0
+Lexicons applied,VADER + AFINN + NRC VAD
+Strongest lexicon predictor,VADER compound (pseudo R² = 0.0019)
+VADER compound median,0.586
+AFINN per-100w median,2.22
+NRC coverage median,73.2%
+NRC arousal Q1→Q5 winrate,48.7% → 50.1%

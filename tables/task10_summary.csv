@@ -1,0 +1,7 @@
+,0
+Training data,"Stanford Politeness (10,956 examples)"
+Best model (by CV AUC),Logistic Regression (AUC = 0.715)
+Held-out test AUC,0.694
+Chatbot responses scored,"58,332"
+Share predicted polite,35.0%
+Win-rate Q1 (rude) → Q5 (polite),47.8% → 51.1%

@@ -1,0 +1,4 @@
+Feature,Coef (no FE),Coef (with FE)
+n_words_resp,0.00447,0.00263
+bullets_n,0.01953,0.00462
+vader_compound,0.12296,0.07863
